@@ -1,0 +1,7 @@
+{
+  "uuid": "window-layout@utils.local",
+  "name": "Window Layout D-Bus",
+  "description": "Exposes a D-Bus interface for listing and placing windows, used by winlayout.py to save and restore window layouts.",
+  "shell-version": ["50"],
+  "version": 1
+}
